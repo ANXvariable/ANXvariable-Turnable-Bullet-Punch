@@ -1,0 +1,10 @@
+﻿{
+	"name": "Turnable Bullet Punch",
+	"version_number": "1.0.0",
+	"website_url": "",
+	"description": "",
+	"dependencies": [
+		"ReturnOfModding-ReturnOfModding-1.1.7",
+		"ReturnsAPI-ReturnsAPI-0.1.19"
+	]
+}
